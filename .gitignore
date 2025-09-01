@@ -1,0 +1,17 @@
+# Eclipse/IDE
+.classpath
+.project
+.settings/
+
+# Compiled files
+bin/
+*.class
+
+# Database (local only)
+library.db
+
+# macOS system files
+.DS_Store
+
+# Build output
+/out/
