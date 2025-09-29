@@ -1,7 +1,7 @@
 # LibrarySystem 📚
 
 A simple but complete **Java console application** that simulates a small library system with real database integration.  
-Built to showcase **OOP**, **JDBC with SQLite**, and basic **CRUD operations** — ideal for a student portfolio (Werkstudent applications).
+Built to showcase **OOP**, **JDBC with SQLite**, and basic **CRUD operations** 
 
 ---
 
